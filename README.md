@@ -1,4 +1,4 @@
-# Name
+# Phạm Văn Bình Minh
 
 Kernel & Reverse Engineering — exploring OS internals, binaries, and low-level behavior.
 
