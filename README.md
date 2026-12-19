@@ -10,7 +10,7 @@ os      : Fedora, Windows
 ```
 
 ## Research & Projects
--updating
+- **[kdrv-compat](https://github.com/pvbinhminh/kdrv-compat)** — Reference Linux platform driver kept building and loading across Linux 5.10–6.12+ with isolated version shims (`class_create()`, `platform_driver::remove()`), sysfs/debugfs views, and delayed work. ![C](https://shields.io) ![Linux](https://shields.io) ![kcompat](https://shields.io)
 
 ## Write-ups & Notes
 -updating
