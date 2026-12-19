@@ -1,16 +1,20 @@
-## Hi there 👋
+# Name
 
-<!--
-**pvbinhminh/pvbinhminh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Kernel & Reverse Engineering — exploring OS internals, binaries, and low-level behavior.
 
-Here are some ideas to get you started:
+```text
+focus   : kernel internals, reverse engineering
+lang    : C/C++, Rust, Python
+tools   : IDA, Ghidra
+os      : Fedora, Windows
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research & Projects
+-updating
+
+## Write-ups & Notes
+-updating
+
+## Contact
+
+- Email: ``
