@@ -5,15 +5,13 @@ Kernel & Reverse Engineering — exploring OS internals, binaries, and low-level
 ```text
 focus   : kernel internals, reverse engineering
 lang    : C/C++, Rust, Python
-tools   : IDA, Ghidra
+tools   : IDA, Ghidra, x64dbg, GDB, Git, CMake, ...
 os      : Fedora, Windows
 ```
 
 ## Research & Projects
-- **[kdrv-compat](https://github.com/pvbinhminh/kdrv-compat)** — Reference Linux platform driver kept building and loading across Linux 5.10–6.12+ with isolated version shims (`class_create()`, `platform_driver::remove()`), sysfs/debugfs views, and delayed work. ![C](https://shields.io) ![Linux](https://shields.io) ![kcompat](https://shields.io)
 
-## Write-ups & Notes
--updating
+- **[kdrv-compat](https://github.com/pvbinhminh/kdrv-compat)** — A reference Linux platform driver designed to build and load across Linux 5.10–6.12+, with isolated version compatibility shims, sysfs/debugfs interfaces, and delayed work.
 
 ## Contact
 
