@@ -13,6 +13,8 @@ os      : Fedora, Windows
 
 - **[kdrv-compat](https://github.com/pvbinhminh/kdrv-compat)** — A reference Linux platform driver designed to build and load across Linux 5.10–6.12+, with isolated version compatibility shims, sysfs/debugfs interfaces, and delayed work.
 
+- **[Emper](https://github.com/Emper-Labs/emper)** — An open-source scientific simulation engine focused on modular architecture, data-oriented design, and high-performance simulation.
+
 ## Contact
 
 - Email: `dawn.pvbm@gmail.com`
