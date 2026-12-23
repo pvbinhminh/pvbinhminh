@@ -15,6 +15,10 @@ os      : Fedora, Windows
 
 - **[Emper](https://github.com/Emper-Labs/emper)** — An open-source scientific simulation engine focused on modular architecture, data-oriented design, and high-performance simulation.
 
+- **[AutoLaoYu](https://github.com/pvbinhminh/AutoLaoYu)** — 
+A lightweight automation tool for manager proxy for LaoYu app.
+
+
 ## Contact
 
 - Email: `dawn.pvbm@gmail.com`
